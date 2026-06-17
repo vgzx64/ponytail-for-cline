@@ -1,0 +1,11 @@
+# These are inside vendor/ponytail/ submodule — tracked by its own git
+vendor/ponytail/node_modules/
+vendor/ponytail/.git/
+
+# Standard ignores
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+Thumbs.db

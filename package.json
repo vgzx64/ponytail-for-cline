@@ -1,0 +1,32 @@
+{
+  "name": "ponytail-for-cline",
+  "version": "1.0.0",
+  "description": "Lazy senior dev mode for Cline — forces the simplest, shortest, most minimal solution that actually works.",
+  "keywords": [
+    "cline",
+    "ponytail",
+    "lazy",
+    "yagni",
+    "minimal",
+    "skill",
+    "rules",
+    "ai-coding-agent",
+    "code-simplification"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vgzx64/ponytail-for-cline.git"
+  },
+  "homepage": "https://github.com/vgzx64/ponytail-for-cline#readme",
+  "bugs": {
+    "url": "https://github.com/vgzx64/ponytail-for-cline/issues"
+  },
+  "files": [
+    ".cline/",
+    ".clinerules/",
+    "docs/",
+    "LICENSE",
+    "README.md"
+  ]
+}

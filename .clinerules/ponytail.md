@@ -1,0 +1,1 @@
+../vendor/ponytail/AGENTS.md
